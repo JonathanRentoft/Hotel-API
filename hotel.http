@@ -1,0 +1,29 @@
+### Get all hotels
+GET http://localhost:7007/hotel
+
+### Get hotel by ID
+GET http://localhost:7007/hotel/1
+
+### Get all rooms for a specific hotel
+GET http://localhost:7007/hotel/1/rooms
+
+### Create a new hotel
+POST http://localhost:7007/hotel
+Content-Type: application/json
+
+{
+  "name": "Scandic Copenhagen",
+  "address": "Vester Søgade 6"
+}
+
+### Update a hotel
+PUT http://localhost:7007/hotel/1
+Content-Type: application/json
+
+{
+  "name": "Scandic Palace Hotel",
+  "address": "Rådhuspladsen 57"
+}
+
+### Delete a hotel
+DELETE http://localhost:7007/hotel/1
